@@ -1,0 +1,1657 @@
+{
+  "key": "engineer|texas|us|1|30|50",
+  "response": [
+    {
+      "title": "Subsea Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Houston",
+          "Woodside"
+        ],
+        "display_name": "Woodside, Houston",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5998255657",
+      "salary_min": 90000,
+      "latitude": 29.7486,
+      "redirect_url": "https://www.adzuna.com/details/5998255657?utm_medium=api&utm_source=75bb8ed5",
+      "longitude": -95.467924,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Momentum Power Corporation"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5ODI1NTY1NyIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.km6ove8fM0TU4fuNF5a-mWc2SrY7FiZ_6ojk0q8Mzwo",
+      "description": "About Momentum Power Momentum Power Corporation (MPC) is developing a subsea nuclear power generation platform combining reactor technology, offshore infrastructure, and advanced energy systems. Our team is progressing the concept through engineering development, targeted verification, regulatory engagement, and deployment planning. The Opportunity Own the electrical power architecture for MPC’s subsea power platform, from turbine-generator interfaces and subsea distribution to shore export, ba…",
+      "salary_is_predicted": "0",
+      "created": "2026-12-10T14:09:14Z",
+      "category": {
+        "tag": "energy-oil-gas-jobs",
+        "label": "Energy, Oil & Gas Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 110000,
+      "contract_time": "full_time"
+    },
+    {
+      "created": "2026-12-11T14:24:31Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_max": 59475.48,
+      "contract_time": "full_time",
+      "description": "Fire Protection Engineer IV OEI (O'Brien Engineering & Architecture) is seeking a full-time Fire Protection Engineer to support facility design projects nationwide, primarily in support of US federal customers (including Veterans Affairs, Army Corps of Engineers, Air Force, Space Force, Homeland Security). Fire Protection Engineer Responsibilities: Supervise the installation of the designed systems and equipment. Prepare cost estimates, specifications, and design analyses. Develop alternate met…",
+      "company": {
+        "display_name": "Obrien Engineering Inc",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMDA0OTU1MCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.8T-wih2JX3S_Hoy71_P-n9OeuO1fwj4g-VfiKxEiwow",
+      "latitude": 32.96613,
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Addison"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Addison, Dallas"
+      },
+      "id": "6000049550",
+      "salary_min": 59475.48,
+      "longitude": -96.7988,
+      "redirect_url": "https://www.adzuna.com/details/6000049550?utm_medium=api&utm_source=75bb8ed5",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Fire Protection Engineer"
+    },
+    {
+      "description": "About Momentum Power Momentum Power Corporation (MPC) is developing a subsea nuclear power generation platform combining reactor technology, offshore infrastructure, and advanced energy systems. Our team is progressing the concept through engineering development, targeted verification, regulatory engagement, and deployment planning. The Opportunity Design and integrate instrumentation, monitoring, control, and data acquisition for reactor systems, safety functions, and non-nuclear test faciliti…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5ODc2NjU0OCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.7MVNkZUmJfMcJv8KL70PY47OGoHxJORqPHzm4E-S_MY",
+      "company": {
+        "display_name": "Momentum Power Corporation",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "contract_time": "full_time",
+      "salary_max": 110000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      },
+      "created": "2026-12-10T20:10:50Z",
+      "salary_is_predicted": "0",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Instrumental & Control Engineer",
+      "longitude": -95.467924,
+      "redirect_url": "https://www.adzuna.com/details/5998766548?utm_medium=api&utm_source=75bb8ed5",
+      "latitude": 29.7486,
+      "salary_min": 90000,
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Houston",
+          "Woodside"
+        ],
+        "display_name": "Woodside, Houston",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5998766548"
+    },
+    {
+      "title": "Confluent - Principal Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "IBM"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjI3MjkyOCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.asfLgJs_GDil04sEWcjsXRGlZvI5TjsdrHdXj62NyFw",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world's leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You'll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…",
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272928?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=BF1E42D05BD5512307E2C5C7BE87C7C4DD19884B",
+      "salary_max": 358000,
+      "longitude": -97.744386,
+      "id": "5996272928",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_min": 192000,
+      "created": "2026-12-09T12:05:44Z",
+      "latitude": 30.272921,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      }
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272942?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=CDC3823E551A121D7AB861BDD93896FD30621FB3",
+      "salary_max": 358000,
+      "longitude": -96.767002,
+      "salary_is_predicted": "0",
+      "id": "5996272942",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ],
+        "display_name": "Dallas, Texas",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_min": 192000,
+      "latitude": 32.798895,
+      "created": "2026-12-09T12:05:44Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "title": "Confluent - Principal Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "IBM"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTk2MjcyOTQyIn0.SyEPC1P7HLMBUV6SPc2v2rV6-yJEx1BKM85ra4lNWec",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world's leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You'll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…"
+    },
+    {
+      "created": "2026-12-09T12:05:45Z",
+      "latitude": 30.272921,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "id": "5996273000",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_min": 192000,
+      "longitude": -97.744386,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996273000?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=2EA48029ABF8D05184130E00D6F754A7AA830A96",
+      "salary_max": 358000,
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…",
+      "company": {
+        "display_name": "IBM",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTk2MjczMDAwIn0.RiKYiMtMoiiN9h2l66iUIcbFAGt00XnAzkzd74D_nvc",
+      "title": "Confluent - Principal Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "longitude": -96.767002,
+      "salary_max": 358000,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272997?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=8239323C2CFE1FA9B06E53366A18055573D67699",
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-12-09T12:05:45Z",
+      "latitude": 32.798895,
+      "salary_min": 192000,
+      "id": "5996272997",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Dallas, Texas"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Confluent - Principal Engineer",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTk2MjcyOTk3In0.E6JSER3WibNK064CbQOg09xVdhYhSVr_LBFPqakHD_k",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "IBM"
+      }
+    },
+    {
+      "description": "About Momentum Power Momentum Power Corporation (MPC) is developing a subsea nuclear power generation platform combining reactor technology, offshore infrastructure, and advanced energy systems. Our team is progressing the concept through engineering development, targeted verification, regulatory engagement, and deployment planning. The Opportunity Lead reactor neutronics and core design analyses and provide defensible core physics inputs to thermal-hydraulics, safety, fuel, and licensing works…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTk4MjU1NjUzIn0.4xxRFW0W5083gwF4oXBXAVhroZY1W4HmPWB-Bmww3-4",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Momentum Power Corporation"
+      },
+      "contract_time": "full_time",
+      "salary_max": 110000,
+      "category": {
+        "tag": "energy-oil-gas-jobs",
+        "label": "Energy, Oil & Gas Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-12-10T14:09:14Z",
+      "salary_is_predicted": "0",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Neutronics Core Design Engineer",
+      "longitude": -95.467924,
+      "redirect_url": "https://www.adzuna.com/details/5998255653?utm_medium=api&utm_source=75bb8ed5",
+      "latitude": 29.7486,
+      "salary_min": 90000,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Woodside, Houston",
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Houston",
+          "Woodside"
+        ]
+      },
+      "id": "5998255653"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Systems Safety Integration Engineer",
+      "longitude": -95.467924,
+      "redirect_url": "https://www.adzuna.com/details/5998255698?utm_medium=api&utm_source=75bb8ed5",
+      "latitude": 29.7486,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Woodside, Houston",
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Houston",
+          "Woodside"
+        ]
+      },
+      "id": "5998255698",
+      "salary_min": 90000,
+      "description": "About Momentum Power Momentum Power Corporation (MPC) is developing a subsea nuclear power generation platform combining reactor technology, offshore infrastructure, and advanced energy systems. Our team is progressing the concept through engineering development, targeted verification, regulatory engagement, and deployment planning. The Opportunity Integrate requirements, design interfaces, safety assumptions, and verification evidence across MPC’s reactor, power conversion, and subsea systems.…",
+      "company": {
+        "display_name": "Momentum Power Corporation",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5ODI1NTY5OCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.ubilkxcvtGPfL4TtATKiys6U9nxFZAB6A2wrISPuOL8",
+      "salary_max": 110000,
+      "contract_time": "full_time",
+      "created": "2026-12-10T14:09:15Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      },
+      "salary_is_predicted": "0"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Confluent - Senior Principal Engineer",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "IBM"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjI3Mjg4OCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.WnmIvd-8_7m6Gx0aUjOlJri2tSiiiJyghD0Bau6wMPg",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world's leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You'll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…",
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272888?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=DA82D0F514367032F8012F02295021B95214F72A",
+      "salary_max": 350000,
+      "longitude": -97.744386,
+      "salary_is_predicted": "0",
+      "id": "5996272888",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_min": 192000,
+      "created": "2026-12-09T12:05:44Z",
+      "latitude": 30.272921,
+      "category": {
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "salary_max": 350000,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272950?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=BBE6BA6E7ADD030CDF3DEBD483ACEBDA699864EC",
+      "longitude": -96.767002,
+      "salary_is_predicted": "0",
+      "id": "5996272950",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Dallas, Texas"
+      },
+      "salary_min": 192000,
+      "latitude": 32.798895,
+      "created": "2026-12-09T12:05:44Z",
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Confluent - Senior Principal Engineer",
+      "company": {
+        "display_name": "IBM",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjI3Mjk1MCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.3tiOrf8tya8RXEs4Miukkk0OFcG09z_Kua5hbkuFIik",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world's leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You'll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…"
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272929?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=EC84942DE22C67116D9DBEFC765B3870B92E3AB1",
+      "salary_max": 358000,
+      "longitude": -97.744386,
+      "salary_min": 192000,
+      "salary_is_predicted": "0",
+      "id": "5996272929",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      },
+      "created": "2026-12-09T12:05:44Z",
+      "latitude": 30.272921,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Confluent - Principal Engineer - AI Productivity",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjI3MjkyOSIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.uIdajU0FuWYPM-bQLmnh0FndjTc6hHbGtFx6MUT73Io",
+      "company": {
+        "display_name": "IBM",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…"
+    },
+    {
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…",
+      "company": {
+        "display_name": "IBM",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjI3MzAwOSIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.wCNGMlosmQnIFuYxyxbnjPt-4JWaEcb98qdhGXo6K3M",
+      "title": "Confluent - Principal Engineer - AI Productivity",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-12-09T12:05:45Z",
+      "latitude": 32.798895,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "id": "5996273009",
+      "salary_is_predicted": "0",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Dallas, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ]
+      },
+      "salary_min": 192000,
+      "longitude": -96.767002,
+      "salary_max": 358000,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996273009?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=120D92F7B971A872DBFA769D78B9C632790793CC"
+    },
+    {
+      "salary_max": 299000,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272986?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=D0751045F091DA8EF7357088E0270AE12E888FC6",
+      "longitude": -96.767002,
+      "salary_is_predicted": "0",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Dallas, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ]
+      },
+      "id": "5996272986",
+      "salary_min": 161000,
+      "created": "2026-12-09T12:05:45Z",
+      "latitude": 32.798895,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Confluent - Staff Software Engineer - Infrastructure",
+      "company": {
+        "display_name": "IBM",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTk2MjcyOTg2In0.79L6dWl1zE7NVYA-IAphwSTcO2VvbNAovetgSvptdR8",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…"
+    },
+    {
+      "salary_is_predicted": "0",
+      "id": "5996272974",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "salary_min": 161000,
+      "created": "2026-12-09T12:05:45Z",
+      "latitude": 30.272921,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      },
+      "salary_max": 299000,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272974?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
+      "longitude": -97.744386,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "IBM"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTk2MjcyOTc0In0.I5IiHrmA9Qdvnz3Un8Xae0Ge9s2X3-lxQwKb7OorA0U",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Confluent - Staff Software Engineer - Infrastructure"
+    },
+    {
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…",
+      "company": {
+        "display_name": "IBM",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTk2MjcyODg2In0.Qqowad-wlw4lz39_vM5FjIfS-7FA3GKsPeIqSkWqSdE",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Confluent - Principal Engineer I - Stream Governance",
+      "latitude": 30.272921,
+      "created": "2026-12-09T12:05:43Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      },
+      "id": "5996272886",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_min": 192000,
+      "longitude": -97.744386,
+      "salary_max": 358000,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272886?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=8E424722E132EBED9731167CCA8BBFD924CD958A"
+    },
+    {
+      "latitude": 32.798895,
+      "created": "2026-12-09T12:05:44Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      },
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Dallas, Texas"
+      },
+      "salary_is_predicted": "0",
+      "id": "5996272911",
+      "salary_min": 192000,
+      "longitude": -96.767002,
+      "salary_max": 358000,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272911?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=E1FE58522453F7C6C5E7ED54262E724BBCCB40CC",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "IBM"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjI3MjkxMSIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.Ksyiv72FTTBR-8uy-kNQIs_B9OS-pAGp8vJErvED5HE",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Confluent - Principal Engineer I - Stream Governance"
+    },
+    {
+      "longitude": -95.201045,
+      "salary_max": 122105.74,
+      "redirect_url": "https://www.adzuna.com/land/ad/5967382831?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=1DC77F5EAE6D5AC1AED3010CD79E7FC454B87F84",
+      "latitude": 29.5294,
+      "created": "2026-11-15T23:35:05Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "salary_is_predicted": "1",
+      "id": "5967382831",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Galveston County",
+          "Friendswood"
+        ],
+        "display_name": "Friendswood, Galveston County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_min": 122105.74,
+      "title": "Construction Engineering Manager",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "description": "Job Description Job Description The Construction Engineering Manager leads construction phase services for infrastructure projects, acting as the Owner’s engineering representative from bid opening through final acceptance and warranty. The position responsibilities include administering construction contracts, overseeing field observation and quality assurance, controlling cost and schedule, and ensuring compliance with Texas public procurement law and state and federal funding requirements. T…",
+      "company": {
+        "display_name": "Adico, LLC",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk2NzM4MjgzMSIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.DJJUb0VCiwmMvUzlN1c_ZVYKodCxMQ04yzvxgFk7W8k"
+    },
+    {
+      "company": {
+        "display_name": "IBM",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjI3Mjk0NiIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.A7C6O5nFghKHNtB2MiksyrY41P0vc6S-DHsGHdm9PK0",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…",
+      "title": "Confluent Senior Software Engineer II, Secure Compute",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "0",
+      "id": "5996272946",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County"
+      },
+      "salary_min": 131000,
+      "latitude": 30.272921,
+      "created": "2026-12-09T12:05:44Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      },
+      "salary_max": 245000,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272946?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=94B383DE8325A9C39CCF333A8B7EE119C0489865",
+      "longitude": -97.744386
+    },
+    {
+      "longitude": -96.767002,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996272924?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=A18AE50084588ED36079498DADB5866CC11AF90C",
+      "salary_max": 245000,
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-12-09T12:05:44Z",
+      "latitude": 32.798895,
+      "salary_min": 131000,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Dallas, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ]
+      },
+      "salary_is_predicted": "0",
+      "id": "5996272924",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Confluent Senior Software Engineer II, Secure Compute",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjI3MjkyNCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.I4nIUV7j1AmfSy5t8jB-p5MW72wU0ZvVVAE1ajUjb5E",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "IBM"
+      }
+    },
+    {
+      "title": "Engineering Operation Technician",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Amazon Data Services, Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTk0OTMwNTAyIn0.qoaMPVVRLoYNgsajbymolodfc9HIQGuc-19LcInf_Ns",
+      "description": "Engineering Operation Technician Join our dynamic team and become a critical guardian of technological infrastructure! As a Data Center Engineering Technician, you'll play a pivotal role in maintaining the heartbeat of mission-critical technology infrastructure, ensuring seamless operations that power global digital experiences. Your expertise will directly contribute to maintaining an extraordinary 99.999% uptime, keeping the digital world running smoothly and efficiently. Engineering Technici…",
+      "redirect_url": "https://www.adzuna.com/land/ad/5994930502?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=C4FDF552BC7682EAC01756C647C859D98CD317BD",
+      "salary_max": 73121.99,
+      "longitude": -102.550128,
+      "location": {
+        "display_name": "Andrews, Andrews County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Andrews County",
+          "Andrews"
+        ]
+      },
+      "salary_is_predicted": "1",
+      "id": "5994930502",
+      "salary_min": 73121.99,
+      "created": "2026-12-08T14:54:50Z",
+      "latitude": 32.324197,
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "title": "Sales Engineer II",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMDk0Mjg4MyIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.JEXJPLd5dEzDOaIl01n7HFPxzUkWuJdsUahGTB9BvJs",
+      "company": {
+        "display_name": "Cable One",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "description": "Job Description Job Description: \\n At Sparklight/Cableone and our Cable One family of brands, we keep our customers and associates connected to what matters most. For our associates, that means: a thriving and rewarding career, respect for the communities where they live and work, a focus on health and wellness, an excellent work/life balance, and an open and inclusive workplace. \\n \\n What You Will Do to Contribute to the Company’s Success \\n \\n Provide technical sales support to our Field Sa…",
+      "salary_max": 76703.57,
+      "redirect_url": "https://www.adzuna.com/land/ad/6000942883?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=5A70334ACD00D3491D7E00A6FC6921DE48424ACC",
+      "longitude": -97.001369,
+      "salary_min": 76703.57,
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Victoria County",
+          "Victoria"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Victoria, Victoria County"
+      },
+      "salary_is_predicted": "1",
+      "id": "6000942883",
+      "category": {
+        "tag": "accounting-finance-jobs",
+        "label": "Accounting & Finance Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-12-12T04:11:27Z",
+      "latitude": 28.858387
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTc3ODk5NDE2In0.oaeXp6lP1EF8dREHhK7iMPXbNtfKeegBzvBNG3egv0A",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "DataAnnotation"
+      },
+      "description": "Job Description About the Role: \\n We are looking for existing software engineers and developers to help advance AI development. As a member of DataAnnotation's Software Engineering team, you'll be part of a growing community of over 100,000 professionals, including front-end, back-end, full-stack, machine learning, DevOps, and other software engineers who are driving real-world impact in AI development. \\n Our platform offers an engaging blend of flexibility and challenge. You'll work closely …",
+      "title": "UI Engineer (part-time work from home) - AI Trainer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 77897.36,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Cedar Park, Williamson County",
+        "area": [
+          "US",
+          "Texas",
+          "Williamson County",
+          "Cedar Park"
+        ]
+      },
+      "salary_is_predicted": "1",
+      "id": "5977899416",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Part time Jobs",
+        "tag": "part-time-jobs"
+      },
+      "created": "2026-11-25T01:03:33Z",
+      "latitude": 30.505198,
+      "salary_max": 77897.36,
+      "redirect_url": "https://www.adzuna.com/land/ad/5977899416?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=7BA6EAD141C6C986114CEAD0370BBDBC62BF2301",
+      "longitude": -97.820289
+    },
+    {
+      "salary_min": 89164.07,
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Denton County",
+          "Little Elm"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Little Elm, Denton County"
+      },
+      "salary_is_predicted": "1",
+      "id": "5989372943",
+      "category": {
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-12-04T04:43:47Z",
+      "latitude": 33.162619,
+      "redirect_url": "https://www.adzuna.com/land/ad/5989372943?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=3108E7207EF6C04D601660549836CCAE116D3B17",
+      "salary_max": 89164.07,
+      "longitude": -96.937505,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4OTM3Mjk0MyIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.PAAwMzS4mYdjm3sI-US-X5LuKEtHwdkwfSbv5DX44i4",
+      "company": {
+        "display_name": "Keller North America, Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "description": "Job Description Job Description Company Logo Responsibilities Keller North America has an opening for a Site Engineer in Little Elm, Texas. Req: BS in Civil Engineering, Geological Engineering, related field or foreign equivalent. One yr of exp in geotechnical engineering, deep foundations and earth retaining structures. Undergraduate coursework will be accepted in lieu of work experience. Position requires 75% domestic travel to project sites. Any suitable combination of education, training an…",
+      "title": "Site Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "salary_max": 105300.08,
+      "redirect_url": "https://www.adzuna.com/land/ad/5999424422?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=B16C3531059B837D4A5270D197098A2D865FC5C0",
+      "longitude": -95.467924,
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Houston",
+          "Woodside"
+        ],
+        "display_name": "Woodside, Houston",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_is_predicted": "1",
+      "id": "5999424422",
+      "salary_min": 105300.08,
+      "latitude": 29.7486,
+      "created": "2026-12-11T06:03:52Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      },
+      "title": "Instrumental & Control Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Momentum Power Corporation"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5OTQyNDQyMiIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.z6UueWK-1JrzSLDNePg2X0vUJ3w3wn2_B3MtI1rC4dw",
+      "description": "Job Description Job Description About Momentum Power\\n Momentum Power Corporation (MPC) is developing a subsea nuclear power generation platform combining reactor technology, offshore infrastructure, and advanced energy systems. Our team is progressing the concept through engineering development, targeted verification, regulatory engagement, and deployment planning. The Opportunity\\n Design and integrate instrumentation, monitoring, control, and data acquisition for reactor systems, safety func…"
+    },
+    {
+      "longitude": -95.4359,
+      "redirect_url": "https://www.adzuna.com/land/ad/5984766098?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=31D91FAC4A0B8FF6004A8C27129D2C1BE35B5E8D",
+      "salary_max": 120000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "latitude": 29.6403,
+      "created": "2026-12-01T08:48:01Z",
+      "salary_min": 85000,
+      "salary_is_predicted": "0",
+      "location": {
+        "display_name": "Trammells, Harris County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Trammells"
+        ]
+      },
+      "id": "5984766098",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Electrical Engineer",
+      "description": "Powell Industries, Inc., a leader in custom-engineered solutions for management and control of electrical frameworks, seeks a skilled Electrical Engineer to join our dynamic team in Houston, Texas. In this role, you will design, develop, and optimize electrical systems and solutions used in varied environments to enhance operational efficiency and safety. This position offers the opportunity to work on groundbreaking projects transforming the electrical engineering landscape. Design electrical …",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTg0NzY2MDk4In0.3lcZx4flqT4DJ8KG3hnkDtJ0lEZvwX3lP4WPpi1mhVk",
+      "company": {
+        "display_name": "Powell Industries",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      }
+    },
+    {
+      "company": {
+        "display_name": "Cherokee Federal",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4MDY2NzI4OCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.vWw5M82rgWUbQJiBm6X4oclJsDlgUxQUPgSbxVd0Kos",
+      "description": "The Civil Infrastructure Engineer – Federal Facilities plans, designs, and supports construction of facility, utility, and infrastructure projects for a U.S. Space Force installation. Working on-site, this role develops and reviews drawings, specifications, cost estimates, and Statements of Work; conducts field surveys and condition assessments; analyzes data using CADD/GIS/BIM tools; applies safety and environmental standards; and provides technical recommendations to support government projec…",
+      "title": "Civil Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Bexar County",
+          "San Antonio"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "San Antonio, Bexar County"
+      },
+      "id": "5980667288",
+      "salary_min": 102000,
+      "created": "2026-11-27T07:02:11Z",
+      "latitude": 29.425427,
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 132000,
+      "redirect_url": "https://www.adzuna.com/land/ad/5980667288?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=CACDAF2FA54D21D607D3452C85875C2404051A5D",
+      "longitude": -98.489353
+    },
+    {
+      "title": "Subsea Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "description": "Job Description Job Description About Momentum Power\\n Momentum Power Corporation (MPC) is developing a subsea nuclear power generation platform combining reactor technology, offshore infrastructure, and advanced energy systems. Our team is progressing the concept through engineering development, targeted verification, regulatory engagement, and deployment planning. The Opportunity\\n Own the electrical power architecture for MPC’s subsea power platform, from turbine-generator interfaces and sub…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTk4NjI2MjUwIn0.7ojLcGKY3RBaHbhur_JpnMWG5jfhuYRQG1Qqu_O0v_I",
+      "company": {
+        "display_name": "Momentum Power Corporation",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": -95.467924,
+      "redirect_url": "https://www.adzuna.com/land/ad/5998626250?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=155146A40B69738CABEA8879B2AF6822EBC93DF2",
+      "salary_max": 92755.58,
+      "category": {
+        "label": "Energy, Oil & Gas Jobs",
+        "tag": "energy-oil-gas-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-12-10T18:03:16Z",
+      "latitude": 29.7486,
+      "salary_min": 92755.58,
+      "location": {
+        "display_name": "Woodside, Houston",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Houston",
+          "Woodside"
+        ]
+      },
+      "salary_is_predicted": "1",
+      "id": "5998626250"
+    },
+    {
+      "title": "Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "description": "Job Description Job Description This is a U.S. based position. All of the programs we support require U.S. citizenship to be eligible for employment. All work must be conducted within the continental U.S. Who we are: Raft (https://TeamRaft.com) is a customer-obsessed non-traditional defense tech company dedicated to empowering U.S. military and government agencies with cutting-edge AI/ML and data solutions. We are a leader in autonomous data fusion and Agentic AI, with a purposeful focus on Dis…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMTM3OTI5NyIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.wsVbk7Jh1zkCjYmzjyf2EMdC8TRd87-AEOYAyk9urT8",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Raft Company Website"
+      },
+      "longitude": -97.744386,
+      "redirect_url": "https://www.adzuna.com/land/ad/6001379297?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=15EB2A2570CE7F74BE3EB801D58678DB4C1C314B",
+      "salary_max": 115619.3,
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "latitude": 30.272921,
+      "created": "2026-12-12T10:54:13Z",
+      "salary_min": 115619.3,
+      "salary_is_predicted": "1",
+      "id": "6001379297",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      }
+    },
+    {
+      "salary_min": 120651.98,
+      "salary_is_predicted": "1",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Mckinney"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Mckinney, Collin County"
+      },
+      "id": "6000346905",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-12-11T17:59:12Z",
+      "latitude": 33.163284,
+      "redirect_url": "https://www.adzuna.com/land/ad/6000346905?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=D7C8349805E2756C98C14F5DD5E829E9FBFCD195",
+      "salary_max": 120651.98,
+      "longitude": -96.589017,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI2MDAwMzQ2OTA1In0.SMNwV5jiR8eZKrsMRIPspmo21M_Nle48wPJmofEY-4I",
+      "company": {
+        "display_name": "Raytheon",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "description": "Job Description Date Posted: 2026-12-10\\n Country: United States of America \\n Location: US-TX-MCKINNEY-513WC ~ 2501 W University Dr ~ WING C BLDG \\n Position Role Type: Onsite \\n U.S. Citizen, U.S. Person, or Immigration Status Requirements: Active and transferable U.S. government issued security clearance is required prior to start date.​ U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance​ \\n Security Clearance Type: DoD Clearance: Secret \\n Security Cle…",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Electro-Optics Systems Engineer I - (Onsite)"
+    },
+    {
+      "description": "Engineering Operation Technician Night Role Join our dynamic team and become a critical guardian of technological infrastructure! As a Data Center Engineering Technician, you'll play a pivotal role in maintaining the heartbeat of mission-critical technology infrastructure, ensuring seamless operations that power global digital experiences. Your expertise will directly contribute to maintaining an extraordinary 99.999% uptime, keeping the digital world running smoothly and efficiently. Engineeri…",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Amazon Data Services, Inc."
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NTAxMjIzOSIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.bWJbNHcLQbCs2lGJBAmAC85BrtK30_FHtLf4O_V5fG4",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Engineering Operation Technician Night Role",
+      "latitude": 32.324197,
+      "created": "2026-12-08T17:07:14Z",
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Andrews County",
+          "Andrews"
+        ],
+        "display_name": "Andrews, Andrews County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_is_predicted": "1",
+      "id": "5995012239",
+      "salary_min": 69230.84,
+      "longitude": -102.550128,
+      "salary_max": 69230.84,
+      "redirect_url": "https://www.adzuna.com/land/ad/5995012239?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=B09F0F339B2045A14BF7A579E3273FE858F7F620"
+    },
+    {
+      "longitude": -97.744386,
+      "salary_max": 78522.77,
+      "redirect_url": "https://www.adzuna.com/land/ad/5992845670?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=79EAA7E7EF2C09B490B661DDB8C48898AE3BDEEB",
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-12-06T22:15:06Z",
+      "latitude": 30.272921,
+      "salary_min": 78522.77,
+      "id": "5992845670",
+      "salary_is_predicted": "1",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "title": "Mechanical Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "description": "Job Description Job Description Mechanical Engineer (MEP), Austin, TX (Remote to Start) RGM Engineering | Full-time RGM Engineering, a commercial MEP firm established 20 years ago in San Antonio, is expanding into Austin and looking for a mechanical engineer to help build the office. You’ll work from home at first, with a commercial office base planned as the market grows. A small ownership stake in the Austin area market is available for the right candidate. Responsibilities Design commercial …",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTkyODQ1NjcwIn0.vxxRgwYVbZP-wVuunm9wjofNVpptBKCH22aTj69WSxc",
+      "company": {
+        "display_name": "Rgm Engineering",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      }
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTgyOTk0NDM2In0.VB4VLJtkqotkrcl4bWksiuGPASFPhn70NbV2inyAry0",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "OEM, Inc."
+      },
+      "description": "Job Description Job Description OEM, Inc. is seeking a motivated Mechanical Engineer to join our engineering team. This position involves designing products, solving manufacturing challenges, improving engineering processes, and taking ownership of projects from concept through production. The ideal candidate has strong technical and problem-solving skills and is comfortable working on projects from initial design and development through prototyping, testing, and final implementation. Responsib…",
+      "title": "Mechanical Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 70902.08,
+      "salary_is_predicted": "1",
+      "id": "5982994436",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Bexar County",
+          "San Antonio"
+        ],
+        "display_name": "San Antonio, Bexar County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "latitude": 29.46357,
+      "created": "2026-11-29T22:56:13Z",
+      "salary_max": 70902.08,
+      "redirect_url": "https://www.adzuna.com/land/ad/5982994436?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=8ABB64BC9500860441C32F7739D44C637320DF75",
+      "longitude": -98.522671
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Mechanical Engineer",
+      "company": {
+        "display_name": "PrideStaff",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMTM5ODcxNiIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.pXI7_KKTAGAFWGFC_-hGSzHXm2ONQtsgg6g176Ghhcg",
+      "description": "Job Description Job Description Job: Mechanical Engineer Pay: $80K - $95K/Yr D.O.E. Location: Hitchcock, TX Schedule: M-F Business Hours Full-time, Direct Hire Great Benefits Including: Medical, Dental, Vision, PTO, 401K & More Mechanical Engineer Job Description: PrideStaff is working with a local manufacturing facility that is in search of a Mechanical Engineer. The Mechanical Engineer will deliver customer-facing technical support for high-performance steel wire ropes across construction, mi…",
+      "redirect_url": "https://www.adzuna.com/land/ad/6001398716?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=F28BFF02D45F61F0EC60410448827C8069E7B84B",
+      "salary_max": 69410.2,
+      "longitude": -95.039054,
+      "salary_is_predicted": "1",
+      "location": {
+        "display_name": "Hitchcock, Galveston County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Galveston County",
+          "Hitchcock"
+        ]
+      },
+      "id": "6001398716",
+      "salary_min": 69410.2,
+      "latitude": 29.299928,
+      "created": "2026-12-12T10:59:39Z",
+      "category": {
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/details/5978291748?utm_medium=api&utm_source=75bb8ed5",
+      "salary_max": 56696.73,
+      "contract_time": "full_time",
+      "salary_is_predicted": "1",
+      "id": "5978291748",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Houston"
+        ],
+        "display_name": "Houston, Harris County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_min": 56696.73,
+      "created": "2026-11-25T07:29:14Z",
+      "category": {
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "title": "Offshore Installation Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Core Group Resources"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk3ODI5MTc0OCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.3-fdhB6AaSw-HyeFH8VPKXMRWZTEf-LJDWxnTuHqcBo",
+      "description": "Offshore Installation Engineer Job Summary: This critical role involves contributing to installation engineering activities, coordinating interfaces with fabrication, procurement, and installation teams, and ensuring the successful execution of complex offshore projects. Candidates with experience in the installation of flexible and umbilical products will find this opportunity particularly rewarding. If you are ready to make a significant impact in offshore engineering, we encourage you to app…"
+    },
+    {
+      "salary_is_predicted": "1",
+      "location": {
+        "display_name": "Mckinney, Collin County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Mckinney"
+        ]
+      },
+      "id": "6000354858",
+      "salary_min": 126043.08,
+      "created": "2026-12-11T18:06:59Z",
+      "latitude": 33.163284,
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "redirect_url": "https://www.adzuna.com/land/ad/6000354858?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=6E991C70CB6DC4150F637B7E9FFED979B2C03C0F",
+      "salary_max": 126043.08,
+      "longitude": -96.589017,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Raytheon"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMDM1NDg1OCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.S2nQ_tKfj7t_yQduuW6C9Tr-T1yKaII5SFpYiEdH_cY",
+      "description": "Job Description Date Posted: 2026-12-10\\n Country: United States of America \\n Location: US-TX-MCKINNEY-513WC ~ 2501 W University Dr ~ WING C BLDG \\n Position Role Type: Onsite \\n U.S. Citizen, U.S. Person, or Immigration Status Requirements: Active and transferable U.S. government issued security clearance is required prior to start date.​ U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance​ \\n Security Clearance Type: DoD Clearance: Secret \\n Security Cle…",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Electro-Optics Systems Engineer II - (Onsite)"
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/land/ad/5985770941?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=6DD0916787C4AC2158E37370437E18307CD5F586",
+      "salary_max": 204750.31,
+      "longitude": -95.609001,
+      "salary_is_predicted": "1",
+      "location": {
+        "display_name": "Sugar Land, Fort Bend County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Fort Bend County",
+          "Sugar Land"
+        ]
+      },
+      "id": "5985770941",
+      "salary_min": 204750.31,
+      "created": "2026-12-02T00:59:37Z",
+      "latitude": 29.618521,
+      "category": {
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Project Engineer I",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "On Time Hire"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4NTc3MDk0MSIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.H1-zY_LhrOrzcCV4jJKwBBJdUFZE68taHgycz41CHtI",
+      "description": "Job Description Job Description Overview Recognized by Clarivate, Forbes, the Human Rights Campaign, and Military Friendly® for innovation, workplace excellence, inclusion, and veteran support. A global building automation and industrial technology company with 100 years of history , 25,000 patents , and 7,000 engineers , operating across 70 countries and 4 major business areas . Its technologies support industries including buildings, manufacturing, healthcare, data centers, and utilities worl…"
+    },
+    {
+      "company": {
+        "display_name": "Creston Water Solutions",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTg0OTk0ODgzIn0.rJxxYQ1HciypMPNTAIQqQ6i7Dsq-7jz6aO-SBwhnkXY",
+      "description": "Job Description Job Description PURPOSE OF THE ROLE Own every US project from purchase order to final payment. The Project Manager is the single point of contact for the customer, engineer, owner and contractor, and is ultimately responsible for two things: obtaining a strong reference from every order, and closing every project at the expected margin or better. KEY RESPONSIBILITIES • Document alignment. Make sure the customer’s documents (plans and specifications, bid forms, contracts and purc…",
+      "title": "Engineering Project Manager",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Montgomery County",
+          "Conroe"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Conroe, Montgomery County"
+      },
+      "salary_is_predicted": "1",
+      "id": "5984994883",
+      "salary_min": 91198.66,
+      "latitude": 30.31203,
+      "created": "2026-12-01T12:47:05Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "salary_max": 91198.66,
+      "redirect_url": "https://www.adzuna.com/land/ad/5984994883?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=466BB3DC8E156F34A8BD0EDAF8FDBD0C842B8DAF",
+      "longitude": -95.425376
+    },
+    {
+      "title": "Senior Engineer - Site Reliability Engineering",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "latitude": 33.1139,
+      "salary_min": 171978.1,
+      "location": {
+        "display_name": "Allen, Collin County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Allen"
+        ]
+      },
+      "id": "5989654100",
+      "longitude": -96.6958,
+      "redirect_url": "https://www.adzuna.com/land/ad/5989654100?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=E06740930C36CC4416918B91AD5D27883C2B1E68",
+      "description": "Role Profile: We are evolving our Site Reliability Engineering capabilities to strengthen reliability, observability, security, and operational excellence across our Markets and Risk Intelligence division. As a Senior SRE , you will be a senior hands-on technical person help shape the foundations of reliability across both new and existing platforms. You will collaborate with Architecture, Engineering, Security, and Platform teams to ensure reliability is built into systems from day one. While …",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4OTY1NDEwMCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.o5hDOCZM_qVyJBNEYtkmX2xHAyakQ7M0Tfj4SOGYKn4",
+      "company": {
+        "display_name": "London Stock Exchange Group",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-12-04T08:37:11Z",
+      "salary_is_predicted": "1",
+      "contract_time": "full_time",
+      "salary_max": 171978.1
+    },
+    {
+      "longitude": -95.30178,
+      "salary_max": 128000,
+      "redirect_url": "https://www.adzuna.com/land/ad/5984562040?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=F95F5FDDDE810C27B46753EDB18688DB78563F63",
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "latitude": 29.55552,
+      "created": "2026-12-01T07:21:42Z",
+      "salary_min": 98000,
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Brazoria County",
+          "Pearland"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Pearland, Brazoria County"
+      },
+      "id": "5984562040",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Application Engineer",
+      "description": "Holland Pump Company is seeking an Application Engineer to support dewatering and pump solutions for construction projects. In this hands-on role, you will design and size temporary pump systems, prepare submittals, and assist with bids and proposals. You’ll work closely with sales, field service, and customers to translate jobsite conditions into practical engineered solutions, troubleshoot performance issues, and optimize system reliability and safety. This role includes site visits, technica…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4NDU2MjA0MCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.C5AL_Gxv95RwGl5v0gWWINit6yoTHVBGXUz-UsoDpy8",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Holland Pump Company"
+      }
+    },
+    {
+      "latitude": 29.334123,
+      "created": "2026-11-19T03:19:55Z",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_is_predicted": "0",
+      "location": {
+        "display_name": "Lackland Air Force Base, Bexar County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Bexar County",
+          "Lackland Air Force Base"
+        ]
+      },
+      "id": "5971353978",
+      "salary_min": 95000,
+      "longitude": -98.541259,
+      "salary_max": 125000,
+      "redirect_url": "https://www.adzuna.com/land/ad/5971353978?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=3A3D8CF854B44178C92DD1379B76289BFB330509",
+      "description": "Ryder System is seeking a Logistics Engineer to design and optimize end-to-end transportation and warehousing solutions for leading brands. In this role, you will analyze shipment, inventory, and operations data to improve cost, service, and reliability across Ryder’s North American network. You will develop transportation and warehouse models, engineer layouts and routing strategies, and lead continuous improvement using Lean and Six Sigma tools. Partnering with operations, IT, and sales, you’…",
+      "company": {
+        "display_name": "Ryder System",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTcxMzUzOTc4In0.s6D5_54j694z138nUoF_uo4af_35QaFuOhWy7zIfmgc",
+      "title": "Logistics Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "title": "Subsea Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "description": "Develop subsea infrastructure and mechanical and structural concepts for a subsea power platform. Design foundations, support frames, lifting interfaces, structures, piping, connectors, valves and routing. Assess marine loads, corrosion, constructability, inspection and maintenance constraints, and coordinate with suppliers and installation contractors on deployment, fabrication, qualification and testing. Develop subsea infrastructure and mechanical and structural concepts through detailed des…",
+      "company": {
+        "display_name": "Momentum Power Corporation",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI2MDAwNjk4NTY3In0.znxjA-pp1qVaD18BDGtitNtUtImEsYS5KRUqQHLKDLA",
+      "longitude": -95.467924,
+      "salary_max": 140000,
+      "redirect_url": "https://www.adzuna.com/land/ad/6000698567?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=EDEAF703471536F435EA30770524ACC26F47BA79",
+      "latitude": 29.7486,
+      "created": "2026-12-12T01:21:24Z",
+      "category": {
+        "label": "Energy, Oil & Gas Jobs",
+        "tag": "energy-oil-gas-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "6000698567",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Houston",
+          "Woodside"
+        ],
+        "display_name": "Woodside, Houston",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_min": 90000
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/land/ad/6000494445?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=12EE80F1ED0DA9C76BBA5524BF10BF76E4C32558",
+      "salary_max": 59807.6,
+      "longitude": -96.7988,
+      "salary_min": 59807.6,
+      "salary_is_predicted": "1",
+      "id": "6000494445",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Addison"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Addison, Dallas"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "trade-construction-jobs",
+        "label": "Trade & Construction Jobs"
+      },
+      "latitude": 32.96613,
+      "created": "2026-12-11T22:06:21Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Fire Protection Engineer",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI2MDAwNDk0NDQ1In0.E15lw9WdX3vfIP4CwgsxGtnpl7002-QrEHuTXUK6wPY",
+      "company": {
+        "display_name": "Obrien Engineering Inc",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "description": "Job Description Job Description \\n \\n Fire Protection Engineer IV \\n OEI (O'Brien Engineering & Architecture) is seeking a full-time Fire Protection Engineer to support facility design projects nationwide, primarily in support of US federal customers (including Veterans Affairs, Army Corps of Engineers, Air Force, Space Force, Homeland Security). \\n Fire Protection Engineer Responsibilities: \\n \\n Supervise the installation of the designed systems and equipment. \\n Prepare cost estimates, speci…"
+    },
+    {
+      "title": "Engineering Manager",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMDUzNjQ0OCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.pgsVX5SLf_ckyk5PbFtePk-no-di44vG6zZXLQH0dAI",
+      "company": {
+        "display_name": "Tigerflow Systems LLC",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "description": "Job Description Job Description Position Overview: The Engineering Manager leads TIGERFLOW's Engineering Department, including Mechanical, Electrical, and Controls Engineering. This position provides technical and managerial leadership throughout the engineering and manufacturing process, ensuring engineering work is accurate, coordinated, properly documented, and completed according to project requirements and schedules. The Engineering Manager plans and assigns resources, establishes prioriti…",
+      "redirect_url": "https://www.adzuna.com/land/ad/6000536448?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=0D172BD9388470F64F5739F0177B376444CCF822",
+      "salary_max": 106320.26,
+      "longitude": -96.767002,
+      "salary_min": 106320.26,
+      "salary_is_predicted": "1",
+      "id": "6000536448",
+      "location": {
+        "display_name": "Dallas, Texas",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ]
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs"
+      },
+      "created": "2026-12-11T22:47:19Z",
+      "latitude": 32.798895
+    },
+    {
+      "description": "Job Description Job Description Description: Reporting structure: · Reports to the General Manager Overall position description: · The Manager position is responsible for all activities associated with their assigned area. Essential functions of the Engineering Manager: · Support manufacturing by resolving engineering, equipment, process, and component issues. Monitor daily process actions and quality activities · Evaluate existing manufacturing processes and make recommendations for improvemen…",
+      "company": {
+        "display_name": "Plano Acquisition LLC",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMTM4MDY0NCIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.jjh84u-2WiA7H6FTZP0NgoPKxqmDljndSHzOBRnPqdU",
+      "title": "Engineering Manager",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-12-12T10:54:37Z",
+      "latitude": 33.060381,
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_is_predicted": "1",
+      "id": "6001380644",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Plano, Collin County",
+        "area": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Plano"
+        ]
+      },
+      "salary_min": 59227.46,
+      "longitude": -96.733343,
+      "redirect_url": "https://www.adzuna.com/land/ad/6001380644?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=32CDE013A4DF3624DB9F1EA8171BB742CA10908D",
+      "salary_max": 59227.46
+    },
+    {
+      "title": "Mechanical Healthcare Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "description": "Job Description Job Description \\n \\n SJS Executives, LLC (SJS), also doing business as SJS Industrial, is currently seeking an experienced Mechanical Healthcare Engineer to work full time for SJS Executives for possible upcoming operations at a local Veteran’s Affairs Hospital in El Paso, Texas. \\n SJS Executives is a Service-Disabled Veteran Owned Small Business (SDVOSB) with 250 employees coast to coast and a headquarters in Virginia Beach, Virginia; we specialize in professional services to…",
+      "company": {
+        "display_name": "SJS Executives LLC",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5MDA1NDI3NSIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.7_x1356lo97y4-h3QZTGpsZ7zsd3FDBReLkPoO9rViE",
+      "longitude": -106.46785,
+      "redirect_url": "https://www.adzuna.com/land/ad/5990054275?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=6599D4D95814A70975470445D6964931A6187A65",
+      "salary_max": 222187.19,
+      "latitude": 31.80948,
+      "created": "2026-12-04T18:20:58Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "El Paso County",
+          "Fort Bliss"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Fort Bliss, El Paso County"
+      },
+      "salary_is_predicted": "1",
+      "id": "5990054275",
+      "salary_min": 222187.19
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Software Engineering Supervisor",
+      "description": "Powell Industries is seeking an Applications Engineering Supervisor to lead a high-performing team building state-of-the-art software applications for enterprise clients. In this role, you will manage the full application lifecycle—from requirements and architecture through development, testing, and deployment—while ensuring solutions are scalable, secure, and reliable. You will mentor engineers, drive Agile practices, and partner closely with product and IT stakeholders. This position offers t…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4NDU2MTc0NyIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.8bK0ErJq3G5dCr8fzmyNXr9OVjDfvc92rE9Pwzqm--c",
+      "company": {
+        "display_name": "Powell Industries",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": -95.4359,
+      "redirect_url": "https://www.adzuna.com/land/ad/5984561747?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=132B1810F5F5D531AC3CF4C350210E2A38BD1D96",
+      "salary_max": 170000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "latitude": 29.6403,
+      "created": "2026-12-01T07:21:28Z",
+      "salary_min": 130000,
+      "salary_is_predicted": "0",
+      "id": "5984561747",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Trammells, Harris County",
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Trammells"
+        ]
+      }
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4MDY2Njc4MyIsInMiOiJ4cjV6YVczMjhSR2o2bzVKc3NNLWV3In0.8hbQVDvT20wDiQxHUh2LOAZXLEuN9yO3_yfscWW3GUU",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Cherokee Federal"
+      },
+      "description": "Provide fire protection engineering expertise for DoD facility projects. Prepare code and life-safety analyses, designs, plans, specifications, and cost estimates; review fire detection, notification, and suppression systems; assess existing facilities and egress; recommend corrective measures; and support construction document reviews and field activities. Prepare building code and life-safety analyses of fire detection, mass notification, and suppression systems. Develop designs, plans, speci…",
+      "title": "Fire Protection Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 85000,
+      "id": "5980666783",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Bexar County",
+          "San Antonio"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "San Antonio, Bexar County"
+      },
+      "category": {
+        "label": "Trade & Construction Jobs",
+        "tag": "trade-construction-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-11-27T07:00:59Z",
+      "latitude": 29.425427,
+      "redirect_url": "https://www.adzuna.com/land/ad/5980666783?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=3109A518429CE71973EAF0E9231D619890AA5781",
+      "salary_max": 125000,
+      "longitude": -98.489353
+    },
+    {
+      "longitude": -98.522671,
+      "salary_max": 76162.79,
+      "redirect_url": "https://www.adzuna.com/land/ad/5982351493?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=39809A4FFBD4D9EF299D589070E2051655B1D3D8",
+      "latitude": 29.46357,
+      "created": "2026-11-29T01:06:17Z",
+      "category": {
+        "label": "Part time Jobs",
+        "tag": "part-time-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_is_predicted": "1",
+      "id": "5982351493",
+      "location": {
+        "display_name": "San Antonio, Bexar County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Bexar County",
+          "San Antonio"
+        ]
+      },
+      "salary_min": 76162.79,
+      "title": "UI Engineer (part-time work from home) - AI Trainer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "description": "Job Description About the Role: \\n We are looking for existing software engineers and developers to help advance AI development. As a member of DataAnnotation's Software Engineering team, you'll be part of a growing community of over 100,000 professionals, including front-end, back-end, full-stack, machine learning, DevOps, and other software engineers who are driving real-world impact in AI development. \\n Our platform offers an engaging blend of flexibility and challenge. You'll work closely …",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "DataAnnotation"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI1OTgyMzUxNDkzIn0.lO1Jhgi_Ao04tme2Z55nTbjmsvbNN5PmyWF3Vy0IOmg"
+    },
+    {
+      "title": "Project Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "description": "Job Description Job Description Way Engineering, Ltd. is a leading mechanical contractor specializing in large-scale commercial HVAC and plumbing projects across the healthcare, commercial, light industrial, and higher education sectors. We deliver high-quality mechanical and plumbing solutions for some of the industry’s most complex and innovative construction projects. Headquartered in Houston, Texas, Way Engineering supports eight offices nationwide and employs more than 2,200 professionals.…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoieHI1emFXMzI4UkdqNm81SnNzTS1ldyIsImkiOiI2MDAxMzgyODIzIn0.Fmd89ffTtByPiWZ_mRdMVJbdyg84WMc8ZWL3UEMyQVQ",
+      "company": {
+        "display_name": "Way Engineering",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "salary_max": 76462.77,
+      "redirect_url": "https://www.adzuna.com/land/ad/6001382823?se=xr5zaW328RGj6o5JssM-ew&utm_medium=api&utm_source=75bb8ed5&v=205E4611AA3E44C0238F9B658261DC7F8624756B",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "created": "2026-12-12T10:55:10Z",
+      "salary_min": 76462.77,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Houston, Harris County",
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Houston"
+        ]
+      },
+      "salary_is_predicted": "1",
+      "id": "6001382823"
+    }
+  ]
+}
