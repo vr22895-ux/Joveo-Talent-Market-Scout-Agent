@@ -1,0 +1,16 @@
+# Core agent framework (StateGraph, interrupt/Command, MemorySaver)
+langgraph==1.3.3
+# Tool decorator (@tool) and structured message types
+langchain==1.6.0
+# Gemini chat model integration (with_structured_output, bind_tools)
+langchain-google-genai==4.6.0
+# Boundary schemas for LLM outputs, postings, and the final brief
+pydantic==2.14.4
+# Typed .env settings loader with startup validation
+pydantic-settings==2.16.4
+# HTTP client for Adzuna API calls
+requests==2.34.2
+# Loads .env into environment variables
+python-dotenv==1.2.4
+# Offline test runner (uses fixtures and mocks, zero live API calls)
+pytest==9.2.0

@@ -1,0 +1,28 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+
+# Local Adzuna disk cache and call-budget state
+.cache/
+
+# Python artifacts and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Internal spec / editor files
+.kiro/
+teaching_rules.md
+
+# Assessment PDF (rule: do not commit to public repo)
+Joveo_Talent_Agent_Assessment.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
