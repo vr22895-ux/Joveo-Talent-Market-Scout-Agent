@@ -131,3 +131,24 @@ FILTER_PROMPT = ChatPromptTemplate.from_messages(
     ]
 )
 
+BROADEN_PROMPT = ChatPromptTemplate.from_messages(
+    [
+        (
+            "system",
+            "Too few relevant postings were found. Suggest 1 or 2 broader or closely related job-title "
+            "search variants that were NOT already searched.\n"
+            "Rules:\n"
+            "- Return up to 2 new title strings in new_variants.\n"
+            "- Keep titles realistic for job boards (do not invent unrelated roles).\n"
+            "- Do not repeat any title already in existing_variants.",
+        ),
+        (
+            "human",
+            "Target role: {role}\n"
+            "Location: {location}\n"
+            "Existing title variants already tried: {existing_variants}",
+        ),
+    ]
+)
+
+
