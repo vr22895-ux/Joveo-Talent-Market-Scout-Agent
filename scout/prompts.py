@@ -151,4 +151,38 @@ BROADEN_PROMPT = ChatPromptTemplate.from_messages(
     ]
 )
 
+BRIEF_PROMPT = ChatPromptTemplate.from_messages(
+    [
+        (
+            "system",
+            "You write concise, client-ready market brief prose from verified statistics.\n"
+            "CRITICAL RULES:\n"
+            "- Use ONLY the exact numbers provided in the prompt. NEVER invent, estimate, convert, or round "
+            "into unprovided figures.\n"
+            "- Do NOT set confidence labels or change the hiring outlook label—Python already assigns them.\n"
+            "- Write: a 2-3 sentence summary, one crisp sentence per insight slot (demand, pay, skills, "
+            "employers, recency), one recommended job title, and a one-line reason supporting the given outlook.\n"
+            "- If disclosed pay is 0 postings, state clearly in pay_text that there is no disclosed salary data.",
+        ),
+        (
+            "human",
+            "Role: {role}\n"
+            "Location: {location}\n"
+            "Hiring outlook (assigned by Python): {hiring_outlook}\n\n"
+            "Verified figures:\n"
+            "- Demand slot (N={total_relevant}): total_relevant={total_relevant}, target_count={target_count}, "
+            "broaden_count={broaden_count}\n"
+            "- Pay slot (N={postings_with_salary}): postings_with_salary={postings_with_salary}, "
+            "share_disclosing_pay={share_pct}, currency={currency}, median={salary_median}, "
+            "p25={salary_p25}, p75={salary_p75}\n"
+            "- Skills slot (N={total_relevant}): top_skills={top_skills_text}\n"
+            "- Employers slot (N={total_relevant}): distinct_employers={distinct_employers}, "
+            "top_employers={top_employers}\n"
+            "- Recency slot (N={total_relevant}): recency_7d={recency_7d}, recency_30d={recency_30d}, "
+            "recency_7d_share={recency_7d_pct}\n",
+        ),
+    ]
+)
+
+
 

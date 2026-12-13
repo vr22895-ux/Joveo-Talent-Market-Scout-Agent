@@ -1,0 +1,6 @@
+Raw request: Engineer, Texas
+Clarifying questions:
+  1. What type of engineer are you hiring for (e.g., Software, Mechanical, Civil, or Data)?
+  2. Should we search all of Texas or focus on a specific metro like Austin, Dallas, or Houston?
+  3. What seniority level are you targeting (e.g., Junior, Mid-level, Senior)?
+User answer: Software Engineer in Austin, Texas, Senior

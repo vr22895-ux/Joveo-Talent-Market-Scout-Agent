@@ -21,21 +21,20 @@ from scout.nodes.clarify import clarify_node
 from scout.nodes.intake import make_intake_node
 from scout.routing import should_broaden, should_clarify
 from scout.state import AgentState
+from scout.nodes.analyze import analyze_node
+from scout.nodes.brief import make_brief_node
+from scout.nodes.broaden import make_broaden_node
+from scout.nodes.fetch import make_fetch_node
+from scout.nodes.filter_relevant import make_filter_relevant_node
+from scout.nodes.plan import make_plan_node
 from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
-
-def _stub_node(state: AgentState) -> dict:
-     # Temporary pass-through for Phase 4 nodes so Checkpoint A runs end-to-end.
-    return{}
-
-def _stub_broaden(state: AgentState) -> dict:
-    # Temporary stub so Checkpoint A exits the broaden loop after BROADEN_MAX tries.
-    return {"broaden_count": state.get("broaden_count", 0) + 1}
 
 def build_graph(
     llm: Any = None,
     cache: Any = None,
     budget: Any = None,
     checkpointer: Any = None,
+    samples_dir: Any = "samples",
 ):
     builder = StateGraph(AgentState)
     # Register all 9 nodes
@@ -45,12 +44,12 @@ def build_graph(
     builder.add_node("apply_answers", make_apply_answers_node(llm))
 
     # Phase 4 nodes: stubs for now so Checkpoint A runs end-to-end
-    builder.add_node("plan",            _stub_node)
-    builder.add_node("fetch",           _stub_node)
-    builder.add_node("filter_relevant", _stub_node)
-    builder.add_node("broaden", _stub_broaden)
-    builder.add_node("analyze",         _stub_node)
-    builder.add_node("brief",           _stub_node)
+    builder.add_node("plan", make_plan_node(llm))
+    builder.add_node("fetch", make_fetch_node(llm, cache=cache, budget=budget))
+    builder.add_node("filter_relevant", make_filter_relevant_node(llm))
+    builder.add_node("broaden", make_broaden_node(llm))
+    builder.add_node("analyze", analyze_node)
+    builder.add_node("brief", make_brief_node(llm, samples_dir=samples_dir))
 
     # Add Edges
     # Entry Point
