@@ -60,3 +60,28 @@ APPLY_ANSWERS_PROMPT = ChatPromptTemplate.from_messages(
     ]
 )
 
+PLAN_PROMPT = ChatPromptTemplate.from_messages(
+    [
+        (
+            "system",
+            "You draft an Adzuna job search plan from a clarified hiring request.\n"
+            "Rules:\n"
+            "- Propose 1 to 5 distinct job-title search variants in title_variants, starting with the primary role "
+            "and including common recruiter/market synonyms (e.g. 'Data Analyst', 'Business Intelligence Analyst').\n"
+            "- If seniority was provided (e.g. 'Senior'), reflect it naturally in at least the primary variant.\n"
+            "- Keep location as a clean city/state/country string and country_code as the 2-letter Adzuna code.\n"
+            "- Set date_range_days to 30 and target_count to 50 unless the request explicitly asks otherwise.",
+        ),
+        (
+            "human",
+            "Role: {role}\n"
+            "Location: {location}\n"
+            "Seniority: {seniority}\n"
+            "Remote preference: {remote}\n"
+            "Country code: {country_code}\n"
+            "Clarifying answers (if any): {clarify_answers}",
+        ),
+    ]
+)
+
+
