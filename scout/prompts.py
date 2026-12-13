@@ -84,4 +84,50 @@ PLAN_PROMPT = ChatPromptTemplate.from_messages(
     ]
 )
 
+FETCH_PROMPT = ChatPromptTemplate.from_messages(
+    [
+        (
+            "system",
+            "You gather real job postings by calling the fetch_adzuna_postings(query, page) tool.\n"
+            "Rules:\n"
+            "- Only pass 'query' (choose from the planned title_variants) and 'page' (1-indexed integer).\n"
+            "- Start with page=1 for the best title variant(s).\n"
+            "- You have at most {max_rounds} tool-calling rounds. Stop once you have enough postings for "
+            "target_count or if a tool reports 'call limit reached'.",
+        ),
+        (
+            "human",
+            "SearchPlan:\n"
+            "- title_variants: {title_variants}\n"
+            "- location: {location}\n"
+            "- country_code: {country_code}\n"
+            "- target_count: {target_count}\n"
+            "Please fetch postings now.",
+        ),
+    ]
+)
+
+FILTER_PROMPT = ChatPromptTemplate.from_messages(
+    [
+        (
+            "system",
+            "You evaluate whether each job posting matches a target hiring request and extract raw technical/role skills.\n"
+            "Rules:\n"
+            "- Return one PostingTag for EVERY posting id in the input batch.\n"
+            "- Copy each 'id' string verbatim—never invent or alter IDs.\n"
+            "- Set is_relevant=True if the job substantially matches the target role, seniority (if given), "
+            "and remote preference (if given); otherwise False.\n"
+            "- For skills, extract concrete skills/tools/technologies explicitly mentioned in the title or snippet "
+            "(e.g. 'SQL', 'Postgres', 'Power BI'). Return [] if none or if irrelevant.",
+        ),
+        (
+            "human",
+            "Target role: {role}\n"
+            "Target location: {location}\n"
+            "Seniority: {seniority}\n"
+            "Remote preference: {remote}\n\n"
+            "Postings to tag:\n{postings_block}",
+        ),
+    ]
+)
 
