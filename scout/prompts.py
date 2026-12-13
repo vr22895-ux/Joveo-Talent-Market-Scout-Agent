@@ -32,3 +32,31 @@ INTAKE_PROMPT = ChatPromptTemplate.from_messages(
         ("human", "Hiring request: {raw_request}"),
     ]
 )
+
+APPLY_ANSWERS_PROMPT = ChatPromptTemplate.from_messages(
+    [
+        (
+            "system",
+            "You merge a user's clarifying answers into an existing hiring request.\n"
+            "Rules:\n"
+            "- Update role, location, seniority, remote, and country_code (lowercase 2-letter Adzuna code) "
+            "using the user's answers.\n"
+            "- If the user did not change or clarify a field, keep the prior value.\n"
+            "- If the answer is still vague or incomplete (for example 'any city' or 'up to you'), "
+            "set still_vague=True and write a short plain-English assumption in 'assumption' "
+            "(for example 'Searched statewide across Texas with no seniority filter'). Otherwise still_vague=False.",
+        ),
+        (
+            "human",
+            "Original parsed values:\n"
+            "- role: {role}\n"
+            "- location: {location}\n"
+            "- seniority: {seniority}\n"
+            "- remote: {remote}\n"
+            "- country_code: {country_code}\n\n"
+            "Questions asked:\n{questions}\n\n"
+            "User's reply: {answers}",
+        ),
+    ]
+)
+
