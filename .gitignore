@@ -16,9 +16,10 @@ __pycache__/
 venv/
 env/
 
-# Internal spec / editor files
+# Internal spec / editor / personal script files
 .kiro/
 teaching_rules.md
+docs/demo-script.md
 
 # Assessment PDF (rule: do not commit to public repo)
 Joveo_Talent_Agent_Assessment.pdf

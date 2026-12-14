@@ -41,9 +41,9 @@ cd "Talent Market Scout Agent -  Assessment"
 python -m venv .venv
 ```
 
-Activate the virtual environment:
+Activate the virtual environment (make sure `(.venv)` is active—especially if Conda `(base)` is active):
 
-- **Windows (PowerShell):** `.\.venv\Scripts\Activate.ps1`
+- **Windows (PowerShell):** `.\.venv\Scripts\Activate.ps1` *(or run `.\.venv\Scripts\python.exe` / `.\.venv\Scripts\pytest.exe` directly without activating)*
 - **macOS / Linux:** `source .venv/bin/activate`
 
 Install pinned dependencies and configure environment variables:
